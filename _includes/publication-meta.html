@@ -1,0 +1,8 @@
+{%- comment -%} Authors, venue with badges. Param: pub {%- endcomment -%}
+{%- assign pm_pub = include.pub -%}
+<div class="pub__authors">{{ pm_pub.authors | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>
+<div class="pub__venue"><span class="pub__venue-name">{{ pm_pub.venue }}</span>{% if pm_pub.track %} · {{ pm_pub.track }}{% endif %}
+{%- for pm_badge in pm_pub.badges -%}
+<span class="badge{% if pm_badge contains 'Award' %} badge--award{% endif %}">{{ pm_badge }}</span>
+{%- endfor -%}
+</div>

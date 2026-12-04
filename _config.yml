@@ -8,11 +8,11 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "oxblood" # custom theme in _sass/theme/_oxblood_*.scss; template themes: "default", "air", "sunrise", "mint", "dirt", "contrast"
 title                    : "Nikolai Röhrich"
 title_separator          : "-"
 name                     : &name "Nikolai Röhrich"
-description              : &description "Nikolai Röhrich: incoming PhD student at EML (Helmholtz Munich & TUM), working on diffusion models, test-time RL, explainability and vision-language models."
+description              : &description "Nikolai Röhrich: incoming PhD student at EML (Helmholtz Munich & TUM), working on diffusion models, test-time RL and explainability."
 url                      : https://ndrohrich.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -28,7 +28,7 @@ author:
   pronouns         : # example: "she/her"  
   bio              : "Incoming PhD student at EML (Helmholtz Munich & TUM) · M.Sc. Computer Science at LMU Munich"
   location         : "Munich, Germany"
-  employer         : "LMU Munich"
+  employer         : # Organization
   uri              : # URL
   email            : "nikolai.roehrich@gmail.com"
 
@@ -251,8 +251,8 @@ defaults:
     values:
       layout: single
       author_profile: true
-      share: true
-      comments: true
+      share: false
+      comments: false
 
 
 # Sass/SCSS

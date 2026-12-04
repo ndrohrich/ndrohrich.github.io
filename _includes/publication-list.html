@@ -1,0 +1,14 @@
+{%- comment -%}
+  List of publications, newest first.
+  Params: selected (only `selected: true`), category (e.g. "conferences"), compact.
+{%- endcomment -%}
+{%- assign plist_selected = include.selected -%}
+{%- assign plist_category = include.category -%}
+{%- assign plist_compact = include.compact -%}
+<div class="pub-list">
+{%- for post in site.publications reversed -%}
+{%- if plist_selected and post.selected != true -%}{%- continue -%}{%- endif -%}
+{%- if plist_category and post.category != plist_category -%}{%- continue -%}{%- endif -%}
+{%- include publication-entry.html compact=plist_compact -%}
+{%- endfor -%}
+</div>

@@ -3,17 +3,28 @@ title: "Concept Guidance: Precise, Training-Free Latent Control for Text-to-Imag
 collection: publications
 category: conferences
 permalink: /publication/2026-concept-guidance
-excerpt: '**Nikolai Röhrich**\*, I. Hans\*, Felix Krause\*, Björn Ommer (\* equal contribution)<br>**Oral, Best Paper Award.** Measures where semantic concepts are represented across the layers of a text-to-image diffusion model and turns this into a training-free guidance mechanism. [[arXiv]](https://arxiv.org/abs/2608.14172) [[Code]](https://github.com/CompVis/concept_guidance)'
 date: 2026-09-01
-venue: 'GCPR 2026 (Oral, Best Paper Award)'
+selected: true
+authors: '**Nikolai Röhrich**\*, I. Hans\*, Felix Krause\*, Björn Ommer'
+equal_contribution: true
+venue: 'GCPR 2026'
+track: 'Main Track'
+badges: ['Oral', 'Best Paper Award']
+tldr: 'Measures where semantic concepts are represented across the layers of a text-to-image diffusion model and turns this into a training-free guidance mechanism.'
 paperurl: 'https://arxiv.org/pdf/2608.14172'
+arxiv: '2608.14172'
+code: 'https://github.com/CompVis/concept_guidance'
 citation: 'N. Röhrich*, I. Hans*, F. Krause*, B. Ommer. (2026). &quot;Concept Guidance: Precise, Training-Free Latent Control for Text-to-Image Generation.&quot; <i>DAGM German Conference on Pattern Recognition (GCPR)</i>. Springer LNCS. To appear. (*equal contribution)'
+bibtex: |
+  @inproceedings{roehrich2026concept,
+    title     = {Concept Guidance: Precise, Training-Free Latent Control for Text-to-Image Generation},
+    author    = {R{\"o}hrich, Nikolai and Hans, I. and Krause, Felix and Ommer, Bj{\"o}rn},
+    booktitle = {DAGM German Conference on Pattern Recognition (GCPR)},
+    series    = {Lecture Notes in Computer Science},
+    publisher = {Springer},
+    year      = {2026},
+    note      = {To appear}
+  }
 ---
 
-**Authors:** **Nikolai Röhrich**\*, I. Hans\*, Felix Krause\*, Björn Ommer (\* equal contribution)
-
-**Venue:** GCPR 2026, main track. **Oral presentation and Best Paper Award.** To appear in Springer LNCS.
-
-**Links:** [arXiv](https://arxiv.org/abs/2608.14172) · [Code](https://github.com/CompVis/concept_guidance)
-
-Concept-aware guidance for text-to-image diffusion models with skipped layers. We measure where semantic concepts are represented across the network's layers and convert that analysis directly into a precise, training-free control mechanism in latent space.
+Concept-aware guidance for text-to-image diffusion models with skipped layers. We measure where semantic concepts are represented across the network's layers and convert that analysis directly into a precise, training-free control mechanism in latent space. Presented as an oral at GCPR 2026 in Siegen, where it received the Best Paper Award.

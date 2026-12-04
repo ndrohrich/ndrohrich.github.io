@@ -1,0 +1,15 @@
+{%- comment -%}
+  Link buttons for one publication. Params: pub (the publication),
+  bibtex_href (where the BibTeX button points; defaults to the paper page anchor).
+{%- endcomment -%}
+{%- include base_path -%}
+{%- assign pl_pub = include.pub -%}
+{%- capture pl_bib -%}{{ include.bibtex_href | default: "" }}{%- endcapture -%}
+{%- if pl_bib == "" -%}{%- capture pl_bib -%}{{ base_path }}{{ pl_pub.url }}#bibtex{%- endcapture -%}{%- endif -%}
+<div class="pub__links">
+{%- if pl_pub.paperurl -%}<a class="pub-btn" href="{{ pl_pub.paperurl }}">PDF</a>{%- endif -%}
+{%- if pl_pub.arxiv -%}<a class="pub-btn" href="https://arxiv.org/abs/{{ pl_pub.arxiv }}">arXiv</a>{%- endif -%}
+{%- if pl_pub.code -%}<a class="pub-btn" href="{{ pl_pub.code }}">Code</a>{%- endif -%}
+{%- if pl_pub.doi -%}<a class="pub-btn" href="https://doi.org/{{ pl_pub.doi }}">DOI</a>{%- endif -%}
+{%- if pl_pub.bibtex -%}<a class="pub-btn" href="{{ pl_bib }}">BibTeX</a>{%- endif -%}
+</div>

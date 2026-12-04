@@ -36,6 +36,11 @@ layout: default
         
         {% if page.collection == 'teaching' %}
           <p> {{ page.type }}, <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
+        {% elsif page.collection == 'publications' %}
+          <div class="pub-header">
+            {% include publication-meta.html pub=page %}
+            {% include publication-links.html pub=page bibtex_href="#bibtex" %}
+          </div>
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}
@@ -47,12 +52,20 @@ layout: default
       <section class="page__content" itemprop="text">
         {{ content }}
 
+        {% if page.collection == 'publications' %}
+          {% if page.equal_contribution %}<p class="pub-note">* Equal contribution.</p>{% endif %}
+          {% if page.bibtex %}
+            <h2 id="bibtex">BibTeX</h2>
+            <pre class="bibtex"><code>{{ page.bibtex | strip | escape }}</code></pre>
+          {% endif %}
+        {% else %}
         {% include /components/citations.html
             citation=page.citation
             paperurl=page.paperurl
             slidesurl=page.slidesurl
             bibtexurl=page.bibtexurl
-        %}         
+        %}
+        {% endif %}
 
         {% if page.link %}<div><a href="{{ page.link }}" class="btn">{{ site.data.ui-text[site.locale].ext_link_label | default: "Direct Link" }}</a></div>{% endif %}
       </section>
@@ -66,7 +79,7 @@ layout: default
 
       {% if page.share %}{% include social-share.html %}{% endif %}
 
-      {% include post_pagination.html %}
+      {% unless page.collection == 'publications' %}{% include post_pagination.html %}{% endunless %}
     </div>
 
     {% if site.comments.provider and page.comments %}

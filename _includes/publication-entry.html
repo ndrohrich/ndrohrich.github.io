@@ -1,0 +1,16 @@
+{%- comment -%}
+  One publication in a list. Expects `post`. Param: compact (hide the one-line summary).
+  Optional front matter `teaser`: image file in /images/ shown to the left.
+{%- endcomment -%}
+{%- include base_path -%}
+<div class="pub{% if post.teaser %} pub--teaser{% endif %}">
+{%- if post.teaser -%}
+<a class="pub__teaser" href="{{ base_path }}{{ post.url }}"><img src="{{ post.teaser | prepend: '/images/' | prepend: base_path }}" alt="" loading="lazy"></a>
+{%- endif -%}
+<div class="pub__body">
+<div class="pub__title"><a href="{{ base_path }}{{ post.url }}">{{ post.title }}</a></div>
+{%- include publication-meta.html pub=post -%}
+{%- unless include.compact -%}{%- if post.tldr -%}<div class="pub__tldr">{{ post.tldr | markdownify | remove: '<p>' | remove: '</p>' | strip }}</div>{%- endif -%}{%- endunless -%}
+{%- include publication-links.html pub=post -%}
+</div>
+</div>

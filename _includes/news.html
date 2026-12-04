@@ -1,0 +1,6 @@
+{%- comment -%} News list from _data/news.yml. Optional: include.limit {%- endcomment -%}
+<ul class="news">
+{%- for item in site.data.news limit: include.limit -%}
+<li><span class="news__date">{{ item.date }}</span><span class="news__text">{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}</span></li>
+{%- endfor -%}
+</ul>

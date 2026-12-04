@@ -1,0 +1,61 @@
+/* ==========================================================================
+    OXBLOOD THEME - LIGHT VERSION
+    Oxblood as the main accent, sand as the secondary accent, warm off-white.
+    ========================================================================== */
+
+/* Color codes used for the theme */
+$primary-color              : #7a1f2b;   // oxblood
+$accent-color               : #c8b48a;   // sand
+$accent-light               : #f4eee2;   // sand, very light (badge backgrounds)
+$gray                       : #7a7470;   // warm gray
+$dark-gray                  : #3a3330;
+$darker-gray                : #2b2522;
+$light-gray                 : #8f8780;
+$lighter-gray               : #e9e3d9;
+
+/* Color codes used for the site */
+$danger-color               : #b3261e;
+$info-color                 : #7a1f2b;
+$notice-color               : #7a7470;
+$success-color              : #4f7a4a;
+$warning-color              : #b07a2a;
+
+/* Other basic settings for the template */
+$border-radius              : 3px;
+$box-shadow                 : none;
+$global-transition          : all 0.15s ease-in-out;
+$masthead-height            : 70px;
+$navicon-width              : 28px;
+$navicon-height             : 4px;
+$sidebar-link-max-width     : 250px;
+$sidebar-screen-min-width   : 1024px;
+
+:root {
+    --global-base-color                 : #{$primary-color};
+    --global-accent-color               : #{$accent-color};
+    --global-accent-light               : #{$accent-light};
+    --global-bg-color                   : #fdfcf9;
+    --global-footer-bg-color            : #f6f2ea;
+    --global-border-color               : #{$lighter-gray};
+    --global-dark-border-color          : #cfc6b8;
+    --global-code-background-color      : #f6f2ea;
+    --global-code-text-color            : #{$darker-gray};
+    --global-fig-caption-color          : #{$gray};
+    --global-link-color                 : #{$primary-color};
+    --global-link-color-hover           : #561520;
+    --global-link-color-visited         : #{$primary-color};
+    --global-masthead-link-color        : #{$dark-gray};
+    --global-masthead-link-color-hover  : #{$primary-color};
+    --global-text-color                 : #{$darker-gray};
+    --global-text-color-light           : #{$gray};
+    --global-thead-color                : #{$accent-light};
+}
+
+/* Typography: serif for text and headings, a quiet sans for UI elements.
+   Fonts are self-hosted (see assets/fonts and _sass/layout/_academic.scss). */
+$serif                      : "Source Serif 4", Georgia, "Times New Roman", serif;
+$sans-serif                 : "Source Sans 3", "Helvetica Neue", Arial, sans-serif;
+$sans-serif-narrow          : $sans-serif;
+$global-font-family         : $serif;
+$header-font-family         : $serif;
+$caption-font-family        : $sans-serif;
