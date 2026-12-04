@@ -4,6 +4,8 @@ collection: publications
 category: workshops
 permalink: /publication/2025-mae-defect-detection-microelectronics
 date: 2025-09-15
+teaser: publications/mae-defect-detection.jpg
+teaser_caption: "Fig. 5: GradCAM attention of a supervised ViT, an ImageNet-pre-trained MAE and our self-pre-trained MAE (left to right, after the original image)."
 selected: false
 authors: '**Nikolai Röhrich**, A. Hoffmann, R. Nordsieck, E. Zarbali, A. Javanmardi'
 venue: 'ECML PKDD 2025 Workshops'

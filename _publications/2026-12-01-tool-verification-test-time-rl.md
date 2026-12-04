@@ -4,6 +4,8 @@ collection: publications
 category: conferences
 permalink: /publication/2026-tool-verification-test-time-rl
 date: 2026-12-01
+teaser: publications/t3rl.png
+teaser_caption: "Fig. 1: tool verification turns skewed majority-vote pseudo-labels into reliable ones."
 selected: true
 authors: 'Ruotong Liao\*, **Nikolai Röhrich**\*, X. Wang, Y. Zhang, Y. Samadzadeh, Volker Tresp, Serena Yeung-Levy'
 equal_contribution: true

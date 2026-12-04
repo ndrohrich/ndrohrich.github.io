@@ -41,6 +41,12 @@ layout: default
             {% include publication-meta.html pub=page %}
             {% include publication-links.html pub=page bibtex_href="#bibtex" %}
           </div>
+          {% if page.teaser %}
+          <figure class="pub-figure">
+            <img src="{{ page.teaser | prepend: '/images/' | prepend: base_path }}" alt="{{ page.teaser_caption | default: page.title | escape }}">
+            {% if page.teaser_caption %}<figcaption>{{ page.teaser_caption }}</figcaption>{% endif %}
+          </figure>
+          {% endif %}
         {% elsif page.venue and page.date %}
           <p>Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

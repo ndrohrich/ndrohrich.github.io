@@ -3,7 +3,9 @@ title: "Preserve the Hard, Regenerate the Rest: Uncertainty-Guided Diffusion Aug
 collection: publications
 category: conferences
 permalink: /publication/2027-uncertainty-guided-diffusion-augmentation
-date: 2027-03-01
+date: 2027-01-04
+teaser: publications/uncertainty-guided-augmentation.jpg
+teaser_caption: "Fig. 1: real image, per-pixel uncertainty of the segmenter, mask of the most uncertain regions, regenerated context."
 selected: true
 authors: '**Nikolai Röhrich**, J. Gleißner, A. H. A. Ibrahim, S. Mertes, T. Huber'
 venue: 'WACV 2027'

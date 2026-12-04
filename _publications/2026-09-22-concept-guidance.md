@@ -3,7 +3,9 @@ title: "Concept Guidance: Precise, Training-Free Latent Control for Text-to-Imag
 collection: publications
 category: conferences
 permalink: /publication/2026-concept-guidance
-date: 2026-09-01
+date: 2026-09-22
+teaser: publications/concept-guidance.jpg
+teaser_caption: "Fig. 1: CFG (top) vs. Concept Guidance (bottom) for text rendering, aesthetics and hands."
 selected: true
 authors: '**Nikolai Röhrich**\*, I. Hans\*, Felix Krause\*, Björn Ommer'
 equal_contribution: true
